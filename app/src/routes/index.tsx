@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { name: "robots", content: "index, follow" },
-      { name: "description", content: "Army Fitness Club is a luxury fitness center in Mersin, Turkey. Train like a soldier with elite coaches, premium equipment and 24/7 motivation. Book a free trial." },
+      { name: "description", content: "Army Fitness Club, Mersin'de bir l\u00fcks fitness merkezidir. Elit antren\u00f6rler, premium ekipman ve 7/24 motivasyon ile asker gibi antrenman yap. \u00dccretsiz deneme." },
     ],
   }),
   component: Index,

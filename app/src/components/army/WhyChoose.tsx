@@ -9,7 +9,7 @@ export function WhyChoose() {
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <h2 className="max-w-3xl font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-            Why soldiers choose <span className="text-signal-gradient">Army</span>
+            Askerler neden <span className="text-signal-gradient">Army</span> seçer
           </h2>
         </Reveal>
 

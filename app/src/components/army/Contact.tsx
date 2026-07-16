@@ -43,9 +43,9 @@ function ContactForm() {
         <div className="flex h-14 w-14 items-center justify-center rounded-full bg-signal/15 text-signal">
           <Icon name="Check" size={26} />
         </div>
-        <h3 className="mt-5 font-display text-xl font-bold">Message received</h3>
+        <h3 className="mt-5 font-display text-xl font-bold">Mesaj alındı</h3>
         <p className="mt-2 text-sm text-text-dim">
-          Our team will reach out within 24 hours.
+          Ekibimiz 24 saat içinde sizinle iletişime geçecek.
         </p>
       </div>
     );
@@ -54,21 +54,21 @@ function ContactForm() {
   return (
     <form onSubmit={onSubmit} className="rounded-2xl border border-white/10 bg-ink-2/50 p-6 md:p-8">
       <div className="grid gap-4 sm:grid-cols-2">
-        <Field label="Name" name="name" type="text" />
-        <Field label="Phone" name="phone" type="tel" />
+        <Field label="İsim" name="name" type="text" />
+        <Field label="Telefon" name="phone" type="tel" />
       </div>
       <div className="mt-4">
-        <Field label="Email" name="email" type="email" required />
+        <Field label="E-posta" name="email" type="email" required />
       </div>
       <div className="mt-4">
         <label className="mb-2 block font-mono text-[10px] uppercase tracking-widest text-text-dim">
-          Message
+          Mesaj
         </label>
         <textarea
           name="message"
           rows={4}
           className="w-full resize-none rounded-xl border border-white/12 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-white/30 outline-none transition focus:border-signal/60"
-          placeholder="Tell us your goals..."
+          placeholder="Hedeflerinizi bizimle paylaşın..."
         />
       </div>
       <button
@@ -76,7 +76,7 @@ function ContactForm() {
         disabled={loading}
         className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-signal py-3.5 font-mono text-xs font-semibold uppercase tracking-widest text-ink transition hover:brightness-110 disabled:opacity-60"
       >
-        {loading ? "Sending..." : "Send message"}
+        {loading ? "Gönderiliyor..." : "Mesaj gönder"}
         <Icon name="Send" size={15} />
       </button>
     </form>
@@ -115,10 +115,10 @@ export function Contact() {
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <p className="mb-4 font-mono text-[11px] uppercase tracking-[0.4em] text-signal">
-            Contact
+            İletişim
           </p>
           <h2 className="font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-            Come train with us
+            Bizimle antrenman yap
           </h2>
         </Reveal>
 
@@ -146,7 +146,7 @@ export function Contact() {
                 </ul>
                 <div className="mt-5 border-t border-white/8 pt-5">
                   <p className="mb-3 font-mono text-[10px] uppercase tracking-widest text-text-faint">
-                    Working hours
+                    Çalışma saatleri
                   </p>
                   <ul className="space-y-2">
                     {club.hours.map((h) => (
@@ -175,7 +175,7 @@ export function Contact() {
 
               <div className="flex-1 overflow-hidden rounded-2xl border border-white/10">
                 <iframe
-                  title="Army Fitness Club location"
+                  title="Army Fitness Club konumu"
                   src={club.mapsEmbed}
                   className="h-64 w-full grayscale-[0.3] md:h-full"
                   loading="lazy"

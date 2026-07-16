@@ -14,7 +14,7 @@ export function Gallery() {
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <h2 className="font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-            Inside the club
+            Kulübün içinden
           </h2>
         </Reveal>
 
@@ -56,13 +56,13 @@ export function Gallery() {
             className="fixed inset-0 z-[120] flex items-center justify-center bg-ink/90 p-4 backdrop-blur-md"
           >
             <button
-              aria-label="Close"
+              aria-label="Kapat"
               className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white"
             >
               <Icon name="X" size={18} />
             </button>
             <button
-              aria-label="Previous"
+              aria-label="Önceki"
               onClick={(e: MouseEvent) => {
                 e.stopPropagation();
                 setActive((p) => (p === null ? 0 : (p - 1 + gallery.length) % gallery.length));
@@ -84,7 +84,7 @@ export function Gallery() {
               </figcaption>
             </motion.figure>
             <button
-              aria-label="Next"
+              aria-label="Sonraki"
               onClick={(e: MouseEvent) => {
                 e.stopPropagation();
                 setActive((p) => (p === null ? 0 : (p + 1) % gallery.length));

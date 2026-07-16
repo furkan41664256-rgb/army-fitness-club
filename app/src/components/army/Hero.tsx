@@ -137,8 +137,8 @@ export function Hero() {
           className="relative z-10 mx-auto w-full max-w-7xl px-5 pb-20 lg:px-8 lg:pb-28"
         >
           <h1 className="font-display text-[15vw] font-extrabold leading-[0.86] tracking-tighter sm:text-7xl md:text-8xl lg:text-[8.5rem]">
-            <HeroHeadline text="TRAIN LIKE" />
-            <HeroHeadline text="A SOLDIER." delay={0.12} className="text-gradient block" />
+            <HeroHeadline text="ASKER GİBİ" />
+            <HeroHeadline text="ANTRENMAN YAP." delay={0.12} className="text-gradient block" />
           </h1>
           <motion.p
             initial={{ opacity: 0, y: 12 }}
@@ -146,7 +146,7 @@ export function Hero() {
             transition={{ delay: 0.7, duration: 0.6 }}
             className="mt-7 max-w-md font-display text-lg text-white/80 sm:text-xl"
           >
-            Strength. Discipline. Transformation.
+            Güç. Disiplin. Dönüşüm.
           </motion.p>
 
           <motion.div
@@ -161,7 +161,7 @@ export function Hero() {
                 to="/membership"
                 className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full bg-signal px-7 py-4 font-mono text-xs font-semibold uppercase tracking-widest text-ink transition hover:shadow-[0_0_40px_rgba(0,230,118,0.45)]"
               >
-                <span className="relative z-10">Become a Member</span>
+                <span className="relative z-10">Üye Ol</span>
                 <Icon name="ArrowRight" size={15} className="relative z-10 transition-transform duration-300 group-hover:translate-x-1" />
                 <span className="pointer-events-none absolute inset-2 rounded-full border border-transparent transition-all duration-300 group-hover:inset-1 group-hover:border-ink/25" />
               </Link>
@@ -172,7 +172,7 @@ export function Hero() {
               to="/contact"
               className="group inline-flex items-center gap-3 py-2 font-mono text-xs uppercase tracking-widest text-white/80 transition hover:text-white"
             >
-              Book Free Trial
+              Ücretsiz Deneme
               <svg width="34" height="12" viewBox="0 0 34 12" fill="none" className="overflow-visible">
                 <path
                   d="M0 6 H30"

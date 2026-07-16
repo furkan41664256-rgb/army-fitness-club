@@ -10,7 +10,7 @@ export function Programs() {
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <h2 className="max-w-2xl font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-            Pick your <span className="text-signal-gradient">mission</span>
+            <span className="text-signal-gradient">Görevini</span> seç
           </h2>
         </Reveal>
 
@@ -25,7 +25,7 @@ export function Programs() {
                   <span
                     className={cn(
                       "absolute right-4 top-4 font-mono text-[9px] uppercase tracking-widest",
-                      p.tag === "Popular" ? "text-signal" : "text-white/40",
+                      p.tag === "Popüler" ? "text-signal" : "text-white/40",
                     )}
                   >
                     {p.tag}
@@ -37,7 +37,7 @@ export function Programs() {
                 <h3 className="font-display text-xl font-bold tracking-tight">{p.name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-text-dim">{p.desc}</p>
                 <span className="mt-6 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-widest text-white/40 transition-colors group-hover:text-signal">
-                  Start program
+                  Programa başla
                   <Icon name="ArrowRight" size={13} />
                 </span>
               </Link>

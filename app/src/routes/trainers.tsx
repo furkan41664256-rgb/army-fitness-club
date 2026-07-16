@@ -7,7 +7,7 @@ export const Route = createFileRoute("/trainers")({
   head: () => ({
     meta: [
       { name: "robots", content: "index, follow" },
-      { name: "description", content: "Meet the certified personal trainers at Army Fitness Club Mersin. Strength, conditioning, bodybuilding and women's fitness specialists." },
+      { name: "description", content: "Mersin Army Fitness Club sertifikalı personal antrenörlerini tanıyın. Kuvvet, kondisyon, vücut geliştirme ve kadın fitness uzmanları." },
     ],
   }),
   component: TrainersPage,
@@ -16,8 +16,8 @@ export const Route = createFileRoute("/trainers")({
 function TrainersPage() {
   return (
     <>
-      <PageHero eyebrow="Trainers" title="Coaches who lead from the front">
-        Certified, competitive, and invested in your progress. Book a session with any of our specialists.
+      <PageHero eyebrow="Antrenörler" title="Önden öncülük eden antrenörler">
+        Sertifikalı, rekabetçi ve ilerlemenize yatırım yapan. Uzmanlarımızdan biriyle seans alın.
       </PageHero>
       <Trainers />
       <Cta />

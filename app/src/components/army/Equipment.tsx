@@ -11,16 +11,16 @@ export function Equipment() {
           <Reveal>
             <div>
               <p className="mb-4 font-mono text-[11px] uppercase tracking-[0.4em] text-signal">
-                The arsenal
+                Cephanelik
               </p>
               <h2 className="max-w-xl font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-                Equipment built for war
+                Savaş için üretilmiş ekipman
               </h2>
             </div>
           </Reveal>
           <Reveal delay={0.1}>
             <p className="max-w-xs text-sm text-text-dim">
-              Five zones. Twenty-plus commercial-grade machines. Zero queues, ever.
+              Beş bölge. Yirmiden fazla ticari sınıf makine. Asla sıra yok.
             </p>
           </Reveal>
         </div>
@@ -51,17 +51,16 @@ export function Equipment() {
           </div>
         </Reveal>
 
-        {/* row-band CTA — shears/shifts on hover (bespoke) */}
         <Reveal delay={0.05}>
           <Link
             to="/classes"
             className="group mt-6 flex items-center justify-between border-t border-white/10 pt-6"
           >
             <span className="font-display text-xl font-bold tracking-tight transition-transform duration-300 group-hover:translate-x-2">
-              Explore the full floor
+              Tüm salonu keşfet
             </span>
             <span className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-signal transition-transform duration-300 group-hover:translate-x-1">
-              View classes
+              Dersleri gör
               <Icon name="ArrowRight" size={15} />
             </span>
           </Link>

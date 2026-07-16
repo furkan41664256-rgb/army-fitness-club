@@ -2,7 +2,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useEffect, useState } from "react";
 import { Logo } from "./Logo";
 
-/** Premium intro loader: black field, pulsing Army logo, percentage counter, smooth exit. Shows once per session. */
+/** Premium yükleme ekranı: siyah zemin, pulslu Army logosu, yüzde sayacı, yumuşak çıkış. Oturum başına bir kez gösterilir. */
 export function Loader() {
   const reduce = useReducedMotion();
   const [done, setDone] = useState(false);

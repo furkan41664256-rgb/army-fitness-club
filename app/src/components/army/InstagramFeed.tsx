@@ -11,9 +11,9 @@ export function InstagramFeed() {
           <Reveal>
             <div>
               <h2 className="font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-                From the floor
+                Sahadan
               </h2>
-              <p className="mt-3 text-text-dim">{club.instagramHandle} on Instagram</p>
+              <p className="mt-3 text-text-dim">Instagram'da {club.instagramHandle}</p>
             </div>
           </Reveal>
           <Reveal delay={0.1}>
@@ -25,7 +25,7 @@ export function InstagramFeed() {
                 className="group inline-flex items-center gap-2.5 rounded-full border border-white/15 px-6 py-3 font-mono text-xs uppercase tracking-widest text-white transition hover:border-signal/60 hover:text-signal"
               >
                 <Icon name="Instagram" size={16} className="text-signal" />
-                Follow
+                Takip Et
               </a>
             </Magnetic>
           </Reveal>
@@ -43,7 +43,7 @@ export function InstagramFeed() {
               >
                 <img
                   src={post.image}
-                  alt="Instagram post"
+                  alt="Instagram gönderisi"
                   loading="lazy"
                   className="w-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />

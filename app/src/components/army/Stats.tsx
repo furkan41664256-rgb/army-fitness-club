@@ -9,7 +9,7 @@ export function Stats() {
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <p className="mb-12 font-mono text-[11px] uppercase tracking-[0.4em] text-signal">
-            By the numbers
+            Rakamlarla
           </p>
         </Reveal>
         <div className="grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-4">

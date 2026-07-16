@@ -6,7 +6,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { name: "robots", content: "index, follow" },
-      { name: "description", content: "Contact Army Fitness Club in Mersin. Book a free trial, ask about membership, or visit us on Kıbrıs Caddesi, Mezitli." },
+      { name: "description", content: "Mersin Army Fitness Club ile iletişime geçin. Ücretsiz deneme ayırın, üyelik hakkında bilgi alın veya Mezitli'de bizi ziyaret edin." },
     ],
   }),
   component: ContactPage,
@@ -15,8 +15,8 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Contact" title="Get in touch">
-        Book your free trial, ask about membership, or come visit us in Mezitli, Mersin.
+      <PageHero eyebrow="İletişim" title="Bizimle antrenman yap">
+        Ücretsiz denemeni ayırt, üyelik hakkında sor veya Mezitli, Mersin'de bizi ziyaret et.
       </PageHero>
       <Contact />
     </>

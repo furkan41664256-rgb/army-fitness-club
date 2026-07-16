@@ -1,20 +1,20 @@
 import { club, faqs, reviewSummary } from "../../lib/site";
 
-/** JSON-LD structured data: HealthClub/LocalBusiness + FAQPage + BreadcrumbList. Static, SSR-rendered. */
+/** JSON-LD yap\u0131sal veri: HealthClub/LocalBusiness + FAQPage + BreadcrumbList. */
 export function StructuredData() {
   const healthClub = {
     "@context": "https://schema.org",
     "@type": "HealthClub",
     name: club.name,
     description:
-      "Luxury fitness center in Mersin, Turkey offering personal training, group classes, premium equipment and nutrition coaching.",
+      "Mersin, T\u00fcrkiye'de l\u00fcks fitness merkezi. Ki\u015fisel antrenman, grup dersleri, premium ekipman ve beslenme ko\u00e7lu\u011fu sunar.",
     url: "https://armyfitnessclub.com",
     telephone: club.phone,
     image: "https://armyfitnessclub.com/assets/hero-a.jpg",
     priceRange: "$$",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Kıbrıs Caddesi No:120",
+      streetAddress: "K\u0131br\u0131s Caddesi No:120",
       addressLocality: "Mezitli",
       addressRegion: "Mersin",
       addressCountry: "TR",
@@ -62,7 +62,7 @@ export function StructuredData() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://armyfitnessclub.com/" },
+      { "@type": "ListItem", position: 1, name: "Anasayfa", item: "https://armyfitnessclub.com/" },
     ],
   };
 

@@ -32,14 +32,14 @@ export function Reviews() {
               <div>
                 <Stars rating={5} />
                 <p className="mt-2 font-mono text-xs uppercase tracking-widest text-text-dim">
-                Based on {reviewSummary.count} reviews
+                {reviewSummary.count} yoruma göre
                 </p>
               </div>
             </div>
           </Reveal>
           <Reveal delay={0.1}>
             <p className="max-w-md text-text-dim md:ml-auto md:text-right">
-              Real members, real progress. Here is what the unit says about training at Army.
+              Gerçek üyeler, gerçek ilerleme. Army'de antrenman yapan timin ne dediği burada.
             </p>
           </Reveal>
         </div>

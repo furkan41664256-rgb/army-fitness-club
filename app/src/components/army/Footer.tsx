@@ -34,7 +34,7 @@ function Newsletter() {
   if (done) {
     return (
       <p className="font-mono text-xs uppercase tracking-widest text-signal">
-        You are on the list.
+        Listedesiniz.
       </p>
     );
   }
@@ -46,14 +46,14 @@ function Newsletter() {
         required
         value={email}
         onChange={(e) => setEmail(e.target.value)}
-        placeholder="Your email"
-        aria-label="Email address"
+        placeholder="E-posta adresiniz"
+        aria-label="E-posta adresiniz"
         className="w-full rounded-full border border-white/12 bg-white/5 px-4 py-2.5 text-sm text-white placeholder:text-white/35 outline-none transition focus:border-signal/60"
       />
       <button
         type="submit"
         disabled={loading}
-        aria-label="Subscribe"
+        aria-label="Abone ol"
         className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-signal text-ink transition hover:brightness-110 disabled:opacity-60"
       >
         <Icon name="ArrowRight" size={16} />
@@ -73,11 +73,11 @@ export function Footer() {
               <Wordmark className="text-xl" />
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-text-dim">
-              Train like a soldier. Luxury fitness in the heart of {club.addressShort}.
+              Asker gibi antrenman yap. {club.addressShort} merkezinde lüks fitness.
             </p>
             <div className="mt-6">
               <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.3em] text-white/40">
-                Join the briefing
+                Bültenimize katıl
               </p>
               <Newsletter />
             </div>
@@ -85,7 +85,7 @@ export function Footer() {
 
           <div>
             <h4 className="mb-4 font-mono text-[10px] uppercase tracking-[0.3em] text-white/40">
-              Navigate
+              Menü
             </h4>
             <ul className="space-y-2.5">
               {nav.map((n) => (
@@ -100,7 +100,7 @@ export function Footer() {
 
           <div>
             <h4 className="mb-4 font-mono text-[10px] uppercase tracking-[0.3em] text-white/40">
-              Programs
+              Programlar
             </h4>
             <ul className="space-y-2.5">
               {programs.slice(0, 6).map((p) => (
@@ -115,7 +115,7 @@ export function Footer() {
 
           <div>
             <h4 className="mb-4 font-mono text-[10px] uppercase tracking-[0.3em] text-white/40">
-              Contact
+              İletişim
             </h4>
             <ul className="space-y-3 text-sm text-text-dim">
               <li className="flex items-start gap-2.5">
@@ -132,7 +132,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Icon name="Clock" size={15} className="shrink-0 text-signal" />
-                <span>Open 7 days a week</span>
+                <span>Hafta 7 gün açık</span>
               </li>
             </ul>
           </div>
@@ -154,8 +154,8 @@ export function Footer() {
             ))}
           </div>
           <div className="flex items-center gap-6 font-mono text-[11px] uppercase tracking-wider text-white/40">
-            <Link to="/privacy" className="transition hover:text-white/70">Privacy</Link>
-            <Link to="/terms" className="transition hover:text-white/70">Terms</Link>
+            <Link to="/privacy" className="transition hover:text-white/70">Gizlilik</Link>
+            <Link to="/terms" className="transition hover:text-white/70">Şartlar</Link>
             <span>© {new Date().getFullYear()} {club.name}</span>
           </div>
         </div>

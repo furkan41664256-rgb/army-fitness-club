@@ -7,7 +7,7 @@ export const Route = createFileRoute("/gallery")({
   head: () => ({
     meta: [
       { name: "robots", content: "index, follow" },
-      { name: "description", content: "Inside Army Fitness Club Mersin. A visual tour of our premium equipment, training zones and atmosphere." },
+      { name: "description", content: "Army Fitness Club Mersin içinden bir görsel tur. Premium ekipmanlarımız, antrenman bölgelerimiz ve atmosferimiz." },
     ],
   }),
   component: GalleryPage,
@@ -16,8 +16,8 @@ export const Route = createFileRoute("/gallery")({
 function GalleryPage() {
   return (
     <>
-      <PageHero eyebrow="Gallery" title="Inside the club">
-        A look at the floor, the zones and the energy that makes Army Fitness Club the premier gym in Mersin.
+      <PageHero eyebrow="Galeri" title="Kulübün içinden">
+        Mersin'in en iyi spor salonu yapan salonu, bölgeleri ve enerjisi.
       </PageHero>
       <Gallery />
       <InstagramFeed />

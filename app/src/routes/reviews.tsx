@@ -7,7 +7,7 @@ export const Route = createFileRoute("/reviews")({
   head: () => ({
     meta: [
       { name: "robots", content: "index, follow" },
-      { name: "description", content: "Army Fitness Club Mersin reviews. Rated 4.9 by 480+ members. Real transformation stories and testimonials." },
+      { name: "description", content: "Army Fitness Club Mersin yorumları. 480+ üye tarafından 4.9 puan. Gerçek dönüşüm hikayeleri ve üye yorumları." },
     ],
   }),
   component: ReviewsPage,
@@ -16,8 +16,8 @@ export const Route = createFileRoute("/reviews")({
 function ReviewsPage() {
   return (
     <>
-      <PageHero eyebrow="Reviews" title="Trusted by the unit">
-        Hundreds of members have transformed their bodies and their lives at Army. Here is what they say.
+      <PageHero eyebrow="Yorumlar" title="Timin güvendiği">
+        Yüzlerce üye bedenlerini ve yaşamlarını Army'de dönüştürdü. İşte dedikleri.
       </PageHero>
       <Reviews />
       <Transformations />

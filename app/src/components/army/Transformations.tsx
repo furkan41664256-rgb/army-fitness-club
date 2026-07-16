@@ -2,15 +2,14 @@ import { useState } from "react";
 import { Reveal } from "./ui/Reveal";
 import { transformations } from "../../lib/site";
 
-/** Before/After comparison slider — single source image, the "before" pane is filtered (dim/grayscale),
- *  the "after" pane is the crisp full-color frame revealed by a draggable handle. */
+/** Önce/Sonra karşılaştırma kaydırıcısı. */
 function BeforeAfter({ src }: { src: string }) {
   const [pos, setPos] = useState(52);
   return (
     <div className="relative aspect-[4/5] w-full select-none overflow-hidden rounded-2xl border border-white/10">
       <img
         src={src}
-        alt="Before transformation"
+        alt="Dönüşüm öncesi"
         className="absolute inset-0 h-full w-full object-cover"
         style={{ filter: "grayscale(1) brightness(0.42) contrast(0.9)" }}
       />
@@ -20,16 +19,16 @@ function BeforeAfter({ src }: { src: string }) {
       >
         <img
           src={src}
-          alt="After transformation"
+          alt="Dönüşüm sonrası"
           className="absolute inset-0 h-full w-full object-cover"
         />
       </div>
 
       <span className="absolute left-3 top-3 rounded-full bg-ink/70 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-white/70">
-        Before
+        Önce
       </span>
       <span className="absolute right-3 top-3 rounded-full bg-signal/20 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-signal">
-        After
+        Sonra
       </span>
 
       <div
@@ -47,7 +46,7 @@ function BeforeAfter({ src }: { src: string }) {
         max={100}
         value={pos}
         onChange={(e) => setPos(Number(e.target.value))}
-        aria-label="Reveal before and after"
+        aria-label="Önce ve sonrayı gör"
         className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
       />
     </div>
@@ -67,7 +66,7 @@ export function Transformations() {
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <Reveal>
           <h2 className="max-w-2xl font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-            Transformation stories
+            Dönüşüm hikayeleri
           </h2>
         </Reveal>
 
@@ -80,9 +79,9 @@ export function Transformations() {
             <Reveal delay={0.1}>
               <div className="grid grid-cols-3 gap-4">
                 {[
-                  { v: featured.lost, l: "Weight lost" },
-                  { v: featured.fat, l: "Body fat" },
-                  { v: featured.muscle, l: "Muscle gained" },
+                  { v: featured.lost, l: "Verilen kilo" },
+                  { v: featured.fat, l: "Vücut yağı" },
+                  { v: featured.muscle, l: "Kazanılan kas" },
                 ].map((m) => (
                   <div key={m.l} className="rounded-xl border border-white/10 bg-ink-2/50 p-4">
                     <div className="font-display text-2xl font-extrabold text-signal-gradient">{m.v}</div>
@@ -98,7 +97,7 @@ export function Transformations() {
                 &ldquo;{featured.quote}&rdquo;
               </blockquote>
               <p className="mt-4 font-mono text-xs uppercase tracking-widest text-text-dim">
-                {featured.name} · {featured.weeks} weeks
+                {featured.name} · {featured.weeks} hafta
               </p>
             </Reveal>
           </div>
@@ -117,18 +116,18 @@ export function Transformations() {
                 <div className="flex flex-col justify-center">
                   <div className="flex flex-wrap gap-4">
                     <span className="font-mono text-[10px] uppercase tracking-widest text-text-faint">
-                      Lost {t.lost}
+                      {t.lost} verdi
                     </span>
                     <span className="font-mono text-[10px] uppercase tracking-widest text-text-faint">
-                      Fat {t.fat}
+                      Yağ {t.fat}
                     </span>
                     <span className="font-mono text-[10px] uppercase tracking-widest text-text-faint">
-                      Muscle {t.muscle}
+                      Kas {t.muscle}
                     </span>
                   </div>
                   <p className="mt-2 text-sm leading-relaxed text-white/80">&ldquo;{t.quote}&rdquo;</p>
                   <p className="mt-2 font-mono text-xs uppercase tracking-widest text-signal">
-                    {t.name} · {t.weeks} weeks
+                    {t.name} · {t.weeks} hafta
                   </p>
                 </div>
               </div>

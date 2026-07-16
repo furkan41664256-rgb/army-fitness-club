@@ -37,7 +37,7 @@ export function Navbar() {
         )}
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 lg:px-8">
-          <Link to="/" className="group flex items-center gap-2.5" aria-label="Army Fitness Club home">
+          <Link to="/" className="group flex items-center gap-2.5" aria-label="Army Fitness Club anasayfa">
             <Logo className="h-8 w-8 transition-transform duration-500 group-hover:rotate-3" />
             <Wordmark className="text-lg" />
           </Link>
@@ -71,7 +71,7 @@ export function Navbar() {
             <Magnetic className="hidden sm:block" strength={0.5}>
               <a
                 href={club.phoneHref}
-                aria-label="Call us"
+                aria-label="Bizi arayın"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/80 transition hover:border-signal/60 hover:text-signal"
               >
                 <Icon name="Phone" size={17} />
@@ -91,7 +91,7 @@ export function Navbar() {
 
             <button
               onClick={() => setOpen(true)}
-              aria-label="Open menu"
+              aria-label="Menüyü aç"
               className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white lg:hidden"
             >
               <Icon name="Menu" size={18} />
@@ -116,7 +116,7 @@ export function Navbar() {
               </Link>
               <button
                 onClick={() => setOpen(false)}
-                aria-label="Close menu"
+                aria-label="Menüyü kapat"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15"
               >
                 <Icon name="X" size={18} />
@@ -146,7 +146,7 @@ export function Navbar() {
             </ul>
             <div className="flex gap-3 px-6 pb-10">
               <a href={club.phoneHref} className="flex-1 rounded-full border border-white/15 py-3 text-center font-mono text-xs uppercase tracking-wider">
-                Call
+                Ara
               </a>
               <a href={club.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex-1 rounded-full bg-signal py-3 text-center font-mono text-xs uppercase tracking-wider text-ink">
                 WhatsApp

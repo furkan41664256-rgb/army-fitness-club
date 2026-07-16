@@ -11,13 +11,13 @@ export function Membership() {
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
             <p className="mb-4 font-mono text-[11px] uppercase tracking-[0.4em] text-signal">
-              Choose your rank
+              Rütbeni seç
             </p>
             <h2 className="font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-              Membership plans
+              Üyelik planları
             </h2>
             <p className="mt-4 text-text-dim">
-              No contracts you cannot escape. Cancel monthly anytime.
+              Kaçamayacağınız sözleşmeler yok. İstediğiniz zaman iptal edin.
             </p>
           </div>
         </Reveal>
@@ -35,7 +35,7 @@ export function Membership() {
               >
                 {p.popular && (
                   <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-signal px-4 py-1 font-mono text-[10px] font-semibold uppercase tracking-widest text-ink">
-                    Most Popular
+                    En Popüler
                   </span>
                 )}
                 <h3 className="font-display text-xl font-bold tracking-tight">{p.name}</h3>
@@ -55,7 +55,6 @@ export function Membership() {
 
                 <p className="mt-6 text-xs text-text-faint">{p.note}</p>
 
-                {/* stamp/press CTA (bespoke to membership) */}
                 <Link
                   to="/membership"
                   className={cn(
@@ -65,7 +64,7 @@ export function Membership() {
                       : "border border-white/15 text-white hover:border-signal/60 hover:text-signal active:scale-[0.97]",
                   )}
                 >
-                  Become a Member
+                  Üye Ol
                 </Link>
               </div>
             </Reveal>

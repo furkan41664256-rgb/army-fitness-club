@@ -8,7 +8,7 @@ export const Route = createFileRoute("/classes")({
   head: () => ({
     meta: [
       { name: "robots", content: "index, follow" },
-      { name: "description", content: "Workout programs and classes at Army Fitness Club Mersin. HIIT, strength, cross training, women's fitness, student and senior programs." },
+      { name: "description", content: "Mersin Army Fitness Club antrenman programları ve dersleri. HIIT, kuvvet, cross training, kadın fitness, öğrenci ve ileri yaş programları." },
     ],
   }),
   component: Classes,
@@ -17,8 +17,8 @@ export const Route = createFileRoute("/classes")({
 function Classes() {
   return (
     <>
-      <PageHero eyebrow="Classes" title="Programs engineered for results">
-        Eight structured programs, each coached and tracked. Pick the mission that fits your goal.
+      <PageHero eyebrow="Dersler" title="Sonuç için tasarlanmış programlar">
+        Sekiz yapılandırılmış program, her biri koçlu ve takipli. Hedefine uygun görevi seç.
       </PageHero>
       <Programs />
       <Equipment />

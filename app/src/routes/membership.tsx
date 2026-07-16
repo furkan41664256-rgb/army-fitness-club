@@ -8,7 +8,7 @@ export const Route = createFileRoute("/membership")({
   head: () => ({
     meta: [
       { name: "robots", content: "index, follow" },
-      { name: "description", content: "Army Fitness Club membership plans in Mersin. Monthly, 3-month and annual options with PT sessions, body analysis and nutrition support." },
+      { name: "description", content: "Mersin Army Fitness Club üyelik planları. Aylık, 3 aylık ve yıllık seçenekler; kişisel antrenman seansları, vücut analizi ve beslenme desteği ile." },
     ],
   }),
   component: MembershipPage,
@@ -17,8 +17,8 @@ export const Route = createFileRoute("/membership")({
 function MembershipPage() {
   return (
     <>
-      <PageHero eyebrow="Membership" title="Choose your rank">
-        Transparent pricing. No hidden fees. Cancel monthly anytime, or lock in your rate for the year.
+      <PageHero eyebrow="Üyelik" title="Rütbeni seç">
+        Şeffaf fiyatlandırma. Gizli ücret yok. İstediğin zaman iptal et veya yıllık fiyatı sabitle.
       </PageHero>
       <Membership />
       <Faq />

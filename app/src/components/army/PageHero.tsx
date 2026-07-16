@@ -1,6 +1,6 @@
 import { type ReactNode } from "react";
 
-/** Shared inner-page header band. */
+/** Sayfa içi ortak başlık bandı. */
 export function PageHero({
   eyebrow,
   title,

@@ -12,7 +12,7 @@ export function Faq() {
       <div className="mx-auto max-w-3xl px-5 lg:px-8">
         <Reveal>
           <h2 className="font-display text-4xl font-extrabold tracking-tighter md:text-6xl">
-            Questions, answered
+            Sorular, yanıtlandı
           </h2>
         </Reveal>
 

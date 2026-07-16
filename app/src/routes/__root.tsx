@@ -26,9 +26,9 @@ import { StructuredData } from "../components/army/StructuredData";
 
 declare const __HF_DESIGN_INSPECTOR__: boolean;
 
-const DEFAULT_TITLE = "Army Fitness Club | Luxury Gym in Mersin";
+const DEFAULT_TITLE = "Army Fitness Club | Mersin L\u00fcks Spor Salonu";
 const DEFAULT_DESCRIPTION =
-  "Army Fitness Club is a premium fitness center in Mersin, Turkey. Train like a soldier with elite coaches, Technogym-grade equipment and 24/7 motivation.";
+  "Army Fitness Club, Mersin'de bir premium fitness merkezidir. Elit antren\u00f6rler, Technogym s\u0131n\u0131f\u0131 ekipman ve 7/24 motivasyon ile asker gibi antrenman yap.";
 
 type AppMeta = {
   og_title?: string | null;
@@ -75,7 +75,7 @@ function buildHead(meta: AppMeta) {
       { name: "description", content: description },
       { name: "author", content: "Army Fitness Club" },
       { name: "theme-color", content: "#050505" },
-      { name: "keywords", content: "gym Mersin, fitness club, personal trainer Mersin, luxury gym Turkey, Army Fitness Club" },
+      { name: "keywords", content: "spor salonu Mersin, fitness kul\u00fcb\u00fc, personal antren\u00f6r Mersin, l\u00fcks spor salonu T\u00fcrkiye, Army Fitness Club" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
@@ -112,18 +112,18 @@ function buildHead(meta: AppMeta) {
 function NotFoundComponent() {
   return (
     <div className="flex min-h-dvh flex-col items-center justify-center gap-5 px-6 text-center">
-      <span className="font-mono text-sm uppercase tracking-[0.3em] text-signal">Error 404</span>
+      <span className="font-mono text-sm uppercase tracking-[0.3em] text-signal">Hata 404</span>
       <h1 className="font-display text-5xl font-extrabold tracking-tighter md:text-7xl">
-        Lost the trail.
+        Yolu kaybettin.
       </h1>
       <p className="max-w-md text-text-dim">
-        This page does not exist or has been moved. Fall back to base.
+        Bu sayfa mevcut de\u011fil veya ta\u015f\u0131nm\u0131\u015f. \u00dcsse d\u00f6n.
       </p>
       <Link
         to="/"
         className="mt-2 inline-flex items-center gap-2 rounded-full border border-signal/60 px-6 py-3 font-mono text-xs uppercase tracking-widest text-signal transition hover:bg-signal hover:text-ink"
       >
-        Return Home
+        Anasayfaya D\u00f6n
       </Link>
     </div>
   );
@@ -138,9 +138,9 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 
   return (
     <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
-      <h1 className="font-display text-4xl font-bold tracking-tight">Mission interrupted</h1>
+      <h1 className="font-display text-4xl font-bold tracking-tight">G\u00f6rev kesintiye u\u011frad\u0131</h1>
       <p className="max-w-sm text-text-dim">
-        Something went wrong on our end. Try again or head back home.
+        Bizim tarafta bir \u015feyler ters gitti. Tekrar dene veya ana sayfaya d\u00f6n.
       </p>
       <div className="mt-2 flex gap-3">
         <button
@@ -150,13 +150,13 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
           }}
           className="rounded-full bg-signal px-6 py-3 font-mono text-xs uppercase tracking-widest text-ink transition hover:brightness-110"
         >
-          Try again
+          Tekrar dene
         </button>
         <Link
           to="/"
           className="rounded-full border border-white/15 px-6 py-3 font-mono text-xs uppercase tracking-widest text-white/80 transition hover:border-white/40"
         >
-          Go home
+          Ana sayfaya d\u00f6n
         </Link>
       </div>
     </div>
@@ -173,7 +173,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" data-theme="default-dark" style={{ colorScheme: "dark" }}>
+    <html lang="tr" data-theme="default-dark" style={{ colorScheme: "dark" }}>
       <head>
         <HeadContent />
       </head>
