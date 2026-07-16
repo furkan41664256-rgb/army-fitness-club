@@ -1,28 +1,48 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Loader } from "../components/army/Loader";
+import { Hero } from "../components/army/Hero";
+import { Stats } from "../components/army/Stats";
+import { WhyChoose } from "../components/army/WhyChoose";
+import { Equipment } from "../components/army/Equipment";
+import { Membership } from "../components/army/Membership";
+import { Trainers } from "../components/army/Trainers";
+import { Programs } from "../components/army/Programs";
+import { Transformations } from "../components/army/Transformations";
+import { InstagramFeed } from "../components/army/InstagramFeed";
+import { Reviews } from "../components/army/Reviews";
+import { Gallery } from "../components/army/Gallery";
+import { Faq } from "../components/army/Faq";
+import { Cta } from "../components/army/Cta";
+import { Contact } from "../components/army/Contact";
 
 export const Route = createFileRoute("/")({
-  // No title/description here on purpose: the home page inherits the app's
-  // editable page metadata from the root route (set via the marketplace meta
-  // API — title/favicon/og), so a shared link to "/" shows the owner's values.
-  // Add a `head` here only to give a SPECIFIC page its own title/description
-  // (a deeper route's head overrides the root's for that page).
+  head: () => ({
+    meta: [
+      { name: "robots", content: "index, follow" },
+      { name: "description", content: "Army Fitness Club is a luxury fitness center in Mersin, Turkey. Train like a soldier with elite coaches, premium equipment and 24/7 motivation. Book a free trial." },
+    ],
+  }),
   component: Index,
 });
 
-// Replace this placeholder. Routes are server-rendered — keep render SSR-safe
-// (no window/document at module top level or during render). See ./README.md.
 function Index() {
   return (
-    <div
-      data-higgsfield-blank-page-placeholder="REMOVE_THIS"
-      className="flex min-h-screen flex-col items-center justify-center gap-3 px-6 text-center"
-    >
-      <h1 className="text-2xl font-semibold tracking-tight">
-        Your website will live here.
-      </h1>
-      <p className="text-base text-gray-500">
-        Ask Higgsfield Supercomputer to build it.
-      </p>
-    </div>
+    <>
+      <Loader />
+      <Hero />
+      <Stats />
+      <WhyChoose />
+      <Equipment />
+      <Membership />
+      <Trainers />
+      <Programs />
+      <Transformations />
+      <InstagramFeed />
+      <Reviews />
+      <Gallery />
+      <Faq />
+      <Cta />
+      <Contact />
+    </>
   );
 }
